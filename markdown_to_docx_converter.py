@@ -44,7 +44,8 @@ def convert_markdown_to_docx(md_file_path, output_path):
             'docx', 
             outputfile=str(output_path),
             extra_args=[
-                '--standalone'
+                '--standalone',
+                f'--resource-path={Path(md_file_path).resolve().parent}{os.pathsep}.',
             ]
         )
         return True
