@@ -161,6 +161,7 @@ Examples:
         print("- Complex markdown syntax not supported by pandoc")
         print("- File encoding issues")
         print("- Missing pandoc installation")
+        sys.exit(1)
 
 def check_dependencies():
     """Check if required dependencies are available"""
